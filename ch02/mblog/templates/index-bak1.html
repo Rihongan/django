@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>我的部落格 My Blog</title>
+  </head>
+
+  <body>
+    <h1>favorite songs</h1>
+    <hr />
+
+    <br />
+    <br />
+    {% for post in posts %}
+    <h2>{{ post.title }}</h2>
+    <a href="/post/{{post.slug}}">{{post.title}}</a>
+    <p>{{ post.body }}</p>
+    {% endfor %}
+
+    <hr />
+    <h3>現在時刻:{{now}}</h3>
+  </body>
+</html>

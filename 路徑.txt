@@ -1,0 +1,21 @@
+C:\ProgramData\anaconda3\envs\02mblog\python.exe
+pip install django
+django-admin startproject mblog
+cd mblog
+python manage.py startapp mysite
+
+python manage.py runserver
+python manage.py runserver 8080
+http://127.0.0.1:8080/
+
+python manage.py makemigrations
+python manage.py migrate
+
+python manage.py createsuperuser
+python manage.py runserver 8080
+http://127.0.0.1:8080/admin
+
+pip install markdown
+
+目前虛擬環境有哪些資訊
+pip list --format=freeze > requirements.txt
